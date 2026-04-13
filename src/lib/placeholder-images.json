@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-workspace",
+      "description": "A modern clean office workspace with laptop and professional aesthetic",
+      "imageUrl": "https://picsum.photos/seed/workspace1/1200/600",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "app-docs",
+      "description": "Document editing interface abstract representation",
+      "imageUrl": "https://picsum.photos/seed/docs/800/600",
+      "imageHint": "writing document"
+    },
+    {
+      "id": "app-sheets",
+      "description": "Data charts and spreadsheet visualization",
+      "imageUrl": "https://picsum.photos/seed/sheets/800/600",
+      "imageHint": "data analysis"
+    },
+    {
+      "id": "app-slides",
+      "description": "Professional presentation slides mockup",
+      "imageUrl": "https://picsum.photos/seed/slides/800/600",
+      "imageHint": "presentation design"
+    },
+    {
+      "id": "app-mail",
+      "description": "Clean email inbox interface mockup",
+      "imageUrl": "https://picsum.photos/seed/mail/800/600",
+      "imageHint": "email inbox"
+    },
+    {
+      "id": "app-notes",
+      "description": "Sticky notes and digital notebooks",
+      "imageUrl": "https://picsum.photos/seed/notes/800/600",
+      "imageHint": "taking notes"
+    },
+    {
+      "id": "app-chat",
+      "description": "Video conferencing and team chat interface",
+      "imageUrl": "https://picsum.photos/seed/chat/800/600",
+      "imageHint": "video meeting"
+    }
+  ]
 }
