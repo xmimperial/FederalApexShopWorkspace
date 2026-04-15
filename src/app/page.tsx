@@ -11,7 +11,6 @@ import {
   Mail, 
   StickyNote, 
   Video, 
-  ArrowRight,
   ShieldCheck,
   Zap,
   Users2,
@@ -97,20 +96,20 @@ export default function Home() {
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
                     <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
                   </span>
-                  New: FederalApex AI Assistant is now live
+                  New: Federal Apex Shop AI Assistant is now live
                 </div>
                 <h1 className="text-5xl lg:text-7xl font-headline font-bold leading-[1.1]">
                   Your Complete <span className="text-primary">Cloud Workspace</span> Solution
                 </h1>
                 <p className="text-xl text-muted-foreground leading-relaxed">
-                  Experience seamless collaboration with FederalApex. A unified suite of productivity tools designed for the modern enterprise.
+                  Experience seamless collaboration with Federal Apex Shop. A unified suite of productivity tools designed for the modern enterprise.
                 </p>
                 <div className="flex flex-wrap gap-4 pt-4">
                   <Button asChild size="lg" className="rounded-full px-8 h-14 text-lg">
-                    <Link href="https://free.federalapex.shop">Get Started Free</Link>
+                    <Link href="/pricing">Get Started Free</Link>
                   </Button>
                   <Button asChild variant="outline" size="lg" className="rounded-full px-8 h-14 text-lg bg-background">
-                    <Link href="https://products.federalapex.shop">View Products</Link>
+                    <Link href="/products">View Products</Link>
                   </Button>
                 </div>
               </div>
@@ -119,7 +118,7 @@ export default function Home() {
                 <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl border bg-card">
                   <Image 
                     src="https://picsum.photos/seed/workspace1/1200/600"
-                    alt="FederalApex Workspace Interface"
+                    alt="Federal Apex Shop Workspace Interface"
                     fill
                     className="object-cover"
                     data-ai-hint="modern office"
@@ -154,7 +153,7 @@ export default function Home() {
                 <div className="inline-flex items-center rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
                   Intelligence Infused
                 </div>
-                <h2 className="text-4xl lg:text-5xl font-headline font-bold">Work Smarter with FederalApex AI</h2>
+                <h2 className="text-4xl lg:text-5xl font-headline font-bold">Work Smarter with Federal Apex Shop AI</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
                   Our integrated AI assistant helps you craft better documents, summarize complex spreadsheets, and capture the essence of your meetings instantly.
                 </p>
@@ -208,7 +207,7 @@ export default function Home() {
                   <Zap className="h-8 w-8" />
                 </div>
                 <h3 className="text-xl font-headline font-bold">Infinite Scalability</h3>
-                <p className="text-muted-foreground">Whether you're a startup or a global corporation, FederalApex grows with your organization's needs.</p>
+                <p className="text-muted-foreground">Whether you're a startup or a global corporation, Federal Apex Shop grows with your organization's needs.</p>
               </div>
            </div>
         </section>
@@ -218,11 +217,11 @@ export default function Home() {
           <div className="container mx-auto px-4 text-center space-y-8">
             <h2 className="text-4xl font-headline font-bold">Ready to modernize your workspace?</h2>
             <p className="text-xl text-primary-foreground/80 max-w-2xl mx-auto">
-              Join thousands of organizations already using FederalApex Workspace to drive innovation and productivity.
+              Join thousands of organizations already using Federal Apex Shop Workspace to drive innovation and productivity.
             </p>
             <div className="flex justify-center gap-4">
               <Button asChild size="lg" variant="secondary" className="rounded-full px-10 h-14 text-lg">
-                <Link href="https://free.federalapex.shop">Try Free Now</Link>
+                <Link href="/pricing">Try Free Now</Link>
               </Button>
             </div>
           </div>
@@ -237,46 +236,46 @@ export default function Home() {
                 <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
                   <span className="font-bold">F</span>
                 </div>
-                <span className="font-headline font-bold">FederalApex</span>
+                <span className="font-headline font-bold">Federal Apex Shop</span>
               </div>
               <p className="text-sm text-muted-foreground">The future of cloud productivity, delivered today.</p>
             </div>
             <div className="space-y-4">
               <h4 className="font-bold">Product</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><Link href="https://docs.federalapex.shop" className="hover:text-primary transition-colors">Documents</Link></li>
-                <li><Link href="https://sheets.federalapex.shop" className="hover:text-primary transition-colors">Spreadsheets</Link></li>
-                <li><Link href="https://slides.federalapex.shop" className="hover:text-primary transition-colors">Presentations</Link></li>
-                <li><Link href="https://mail.federalapex.shop" className="hover:text-primary transition-colors">Email</Link></li>
+                <li><Link href="/products" className="hover:text-primary transition-colors">Documents</Link></li>
+                <li><Link href="/products" className="hover:text-primary transition-colors">Spreadsheets</Link></li>
+                <li><Link href="/products" className="hover:text-primary transition-colors">Presentations</Link></li>
+                <li><Link href="/products" className="hover:text-primary transition-colors">Email</Link></li>
               </ul>
             </div>
             <div className="space-y-4">
               <h4 className="font-bold">Company</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><Link href="https://about.federalapex.shop" className="hover:text-primary transition-colors">About Us</Link></li>
-                <li><Link href="https://careers.federalapex.shop" className="hover:text-primary transition-colors">Careers</Link></li>
-                <li><Link href="https://press.federalapex.shop" className="hover:text-primary transition-colors">Press</Link></li>
+                <li><Link href="/about" className="hover:text-primary transition-colors">About Us</Link></li>
+                <li><Link href="/careers" className="hover:text-primary transition-colors">Careers</Link></li>
+                <li><Link href="/press" className="hover:text-primary transition-colors">Press</Link></li>
               </ul>
             </div>
             <div className="space-y-4">
               <h4 className="font-bold">Support</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><Link href="https://help.federalapex.shop" className="hover:text-primary transition-colors">Help Center</Link></li>
-                <li><Link href="https://status.federalapex.shop" className="hover:text-primary transition-colors">System Status</Link></li>
-                <li><Link href="https://contact.federalapex.shop" className="hover:text-primary transition-colors">Contact</Link></li>
+                <li><Link href="/support" className="hover:text-primary transition-colors">Help Center</Link></li>
+                <li><Link href="/support" className="hover:text-primary transition-colors">System Status</Link></li>
+                <li><Link href="/support" className="hover:text-primary transition-colors">Contact</Link></li>
               </ul>
             </div>
             <div className="space-y-4">
               <h4 className="font-bold">Legal</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><Link href="https://privacy.federalapex.shop" className="hover:text-primary transition-colors">Privacy Policy</Link></li>
-                <li><Link href="https://terms.federalapex.shop" className="hover:text-primary transition-colors">Terms of Service</Link></li>
-                <li><Link href="https://security.federalapex.shop" className="hover:text-primary transition-colors">Security</Link></li>
+                <li><Link href="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link></li>
+                <li><Link href="/terms" className="hover:text-primary transition-colors">Terms of Service</Link></li>
+                <li><Link href="/security" className="hover:text-primary transition-colors">Security</Link></li>
               </ul>
             </div>
           </div>
           <div className="border-t pt-8 text-center text-sm text-muted-foreground">
-            <p>© {new Date().getFullYear()} FederalApex Workspace. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Federal Apex Shop Workspace. All rights reserved.</p>
           </div>
         </div>
       </footer>

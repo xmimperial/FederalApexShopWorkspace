@@ -12,10 +12,10 @@ import {
 } from "@/components/ui/dropdown-menu"
 
 const links = [
-  { name: "Home", href: "https://home.federalapex.shop", icon: LayoutDashboard },
-  { name: "Products", href: "https://products.federalapex.shop", icon: Package },
-  { name: "Pricing", href: "https://pricing.federalapex.shop", icon: CreditCard },
-  { name: "Support", href: "https://support.federalapex.shop", icon: HelpCircle },
+  { name: "Home", href: "/", icon: LayoutDashboard },
+  { name: "Products", href: "/products", icon: Package },
+  { name: "Pricing", href: "/pricing", icon: CreditCard },
+  { name: "Support", href: "/support", icon: HelpCircle },
 ]
 
 export function Navbar() {
@@ -28,7 +28,7 @@ export function Navbar() {
               <span className="text-xl font-bold">F</span>
             </div>
             <span className="text-xl font-headline font-bold text-foreground">
-              FederalApex <span className="text-primary">Workspace</span>
+              Federal Apex Shop <span className="text-primary">Workspace</span>
             </span>
           </Link>
         </div>
@@ -51,7 +51,7 @@ export function Navbar() {
                 </DropdownMenuItem>
               ))}
               <DropdownMenuItem asChild>
-                <Link href="https://free.federalapex.shop" className="font-bold text-primary">
+                <Link href="/pricing" className="font-bold text-primary">
                   Free Access
                 </Link>
               </DropdownMenuItem>

@@ -3,8 +3,8 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'FederalApex Workspace | Modern Productivity Suite',
-  description: 'Create, edit, and collaborate in the cloud with FederalApex Shop Online Suite.',
+  title: 'Federal Apex Shop Workspace | Modern Productivity Suite',
+  description: 'Create, edit, and collaborate in the cloud with Federal Apex Shop Online Suite.',
 };
 
 export default function RootLayout({
