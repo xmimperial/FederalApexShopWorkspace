@@ -9,7 +9,9 @@ import {
   Presentation, 
   Mail, 
   StickyNote, 
-  Video 
+  Video,
+  Box,
+  Code2
 } from "lucide-react"
 
 const products = [
@@ -54,6 +56,20 @@ const products = [
     icon: Video,
     launchUrl: "https://meet.federalapex.shop",
     color: "#0078D4"
+  },
+  {
+    title: "OrbitRender Universal 3D Viewer",
+    description: "High-performance 3D visualization for complex models and CAD designs directly in your browser.",
+    icon: Box,
+    launchUrl: "https://orbit.federalapex.shop",
+    color: "#F25022"
+  },
+  {
+    title: "CodeSandbox Live",
+    description: "Cloud-based collaborative IDE for real-time pair programming and instant prototyping.",
+    icon: Code2,
+    launchUrl: "https://code.federalapex.shop",
+    color: "#7FBA00"
   }
 ]
 
