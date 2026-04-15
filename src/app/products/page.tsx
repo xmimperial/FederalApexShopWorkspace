@@ -1,4 +1,3 @@
-
 "use client"
 
 import { Navbar } from "@/components/navbar"
@@ -61,7 +60,10 @@ const products = [
     title: "OrbitRender Universal 3D Viewer",
     description: "High-performance 3D visualization for complex models and CAD designs directly in your browser.",
     icon: Box,
-    launchUrl: "https://orbit.federalapex.shop",
+    links: [
+      { label: "Launch App", url: "https://3d.federalapex.shop" },
+      { label: "Launch App", url: "https://3dx.federalapex.shop", badge: "ModelVue | BETA" }
+    ],
     color: "#F25022"
   },
   {
