@@ -104,14 +104,6 @@ export default function Home() {
                 <p className="text-xl text-muted-foreground leading-relaxed">
                   Experience seamless collaboration with Federal Apex Shop. A unified suite of productivity tools designed for the modern enterprise.
                 </p>
-                <div className="flex flex-wrap gap-4 pt-4">
-                  <Button asChild size="lg" className="rounded-full px-8 h-14 text-lg">
-                    <Link href="/pricing">Get Started Free</Link>
-                  </Button>
-                  <Button asChild variant="outline" size="lg" className="rounded-full px-8 h-14 text-lg bg-background">
-                    <Link href="/products">View Products</Link>
-                  </Button>
-                </div>
               </div>
               <div className="relative">
                 <div className="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-primary/20 to-accent/20 blur-2xl"></div>
